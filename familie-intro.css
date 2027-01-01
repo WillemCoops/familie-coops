@@ -22,7 +22,7 @@
   letter-spacing: .15em;
   text-transform: uppercase;
 }
-.familie-intro .familie-intro-tekst h2 {
+.familie-intro .familie-intro-tekst :is(h1,h2) {
   margin: 0;
   color: #681f30;
   font-size: clamp(1.9rem, 4vw, 3.5rem);
@@ -30,7 +30,7 @@
   line-height: 1.15;
   text-wrap: balance;
 }
-.familie-intro-tekst h2 + p { margin: .85rem 0 0; max-width: 52ch; }
+.familie-intro-tekst :is(h1,h2) + p { margin: .85rem 0 0; max-width: 52ch; }
 .familie-intro > img {
   display: block;
   width: 100%;

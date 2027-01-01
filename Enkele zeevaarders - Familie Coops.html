@@ -28,7 +28,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .contents { display: flex; flex-wrap: wrap; gap: .55rem 1.35rem; font: .9rem/1.5 system-ui, sans-serif; }
 .hero { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); align-items: center; gap: clamp(1.5rem, 5vw, 4rem); padding-block: clamp(2rem, 6vw, 5rem) 2.4rem; }
 .eyebrow { margin: 0 0 .75rem; color: var(--wine); font: 650 .76rem/1.4 system-ui, sans-serif; text-transform: uppercase; letter-spacing: .12em; }
-h1, h2, h3 { text-wrap: balance; }
+h1, h2, h3, .site-title { text-wrap: balance; }
 h1 { margin: 0; font-size: clamp(2.75rem, 5.5vw, 4.8rem); font-weight: 500; line-height: 1.03; letter-spacing: -.045em; }
 .subtitle { margin: .8rem 0; font-size: clamp(1.4rem, 2.6vw, 2rem); color: var(--wine); line-height: 1.25; font-style: italic; }
 .intro { max-width: 47ch; }
@@ -85,7 +85,7 @@ body{background:#f7f2e8;color:#292e2b}
 .masthead{background:linear-gradient(100deg,#f1e8db 0%,#fbf8f2 65%,#e9e0d2 100%);border-bottom:3px solid #681f30;padding:0;display:block}
 .masthead-inner{max-width:1350px;margin:auto;padding:25px 36px 19px;display:flex;align-items:center;justify-content:space-between;min-height:190px;gap:25px}
 .masthead .identity a{text-decoration:none;color:inherit}
-.masthead .identity h1{font-weight:normal;font-size:clamp(43px,6vw,85px);line-height:1;margin:0;color:#681f30;letter-spacing:.012em}
+.masthead .identity :is(h1,.site-title){font-weight:normal;font-size:clamp(43px,6vw,85px);line-height:1;margin:0;color:#681f30;letter-spacing:.012em}
 .masthead .identity p{font:small-caps 16px Georgia,serif;letter-spacing:.18em;color:#5c6862;margin:17px 0 0}
 .masthead .crest{height:158px;width:170px;object-fit:contain;flex-shrink:0;filter:drop-shadow(0 3px 4px #0002)}
 .topnav{background:#173b34;display:flex;justify-content:center;flex-wrap:wrap;gap:0;padding:0;box-shadow:0 4px 10px #0002}
@@ -98,7 +98,7 @@ body{background:#f7f2e8;color:#292e2b}
 .layout>main a:hover{color:#173b34}
 footer{max-width:1350px}
 @media(max-width:1000px){.topnav a{padding:13px 16px;font-size:15px}}
-@media(max-width:580px){.masthead-inner{padding:18px;min-height:125px}.masthead .identity h1{font-size:37px}.masthead .identity p{font-size:11px;letter-spacing:.07em}.masthead .crest{height:90px;width:95px}.topnav a{font-size:13px;padding:11px 12px}}
+@media(max-width:580px){.masthead-inner{padding:18px;min-height:125px}.masthead .identity :is(h1,.site-title){font-size:37px}.masthead .identity p{font-size:11px;letter-spacing:.07em}.masthead .crest{height:90px;width:95px}.topnav a{font-size:13px;padding:11px 12px}}
 @media print{.masthead{border-bottom:1px solid #ddd}.masthead-inner{min-height:0}.masthead .crest{height:80px}}
 
 .layout > main .article-return { margin: 0 0 1rem; font-size: .95rem; }
@@ -158,7 +158,7 @@ footer{max-width:1350px}
 <body id="boven">
 <span id="pagina-boven"></span>
   <a class="skip" href="#artikel">Naar het artikel</a>
-  <header class="masthead"><div class="masthead-inner"><div class="identity"><a href="https://willemcoops.github.io/familie-coops/index.html"><h1>Familie Coops</h1></a><p>Geschiedenis &nbsp; • &nbsp; Genealogie &nbsp; • &nbsp; Biografieën &nbsp; • &nbsp; Heraldiek</p></div><a aria-label="Bekijk het familiewapen" href="https://willemcoops.github.io/familie-coops/Heraldiek%20-%20Familie%20Coops.html"><img alt="Familiewapen Coops" class="crest" src="https://willemcoops.github.io/familie-coops/wapen-coops-transparant.png"></a></div></header>
+  <header class="masthead"><div class="masthead-inner"><div class="identity"><a href="https://willemcoops.github.io/familie-coops/index.html"><div class="site-title">Familie Coops</div></a><p>Geschiedenis &nbsp; • &nbsp; Genealogie &nbsp; • &nbsp; Biografieën &nbsp; • &nbsp; Heraldiek</p></div><a aria-label="Bekijk het familiewapen" href="https://willemcoops.github.io/familie-coops/Heraldiek%20-%20Familie%20Coops.html"><img alt="Familiewapen Coops" class="crest" src="https://willemcoops.github.io/familie-coops/wapen-coops-transparant.png"></a></div></header>
   <nav aria-label="Hoofdnavigatie" class="topnav"><a href="https://willemcoops.github.io/familie-coops/index.html">Home</a><a href="https://willemcoops.github.io/familie-coops/Genealogie%20-%20Familie%20Coops.html">Genealogie</a><a href="https://willemcoops.github.io/familie-coops/Biografie%C3%ABn%20-%20Familie%20Coops.html">Biografieën</a><a href="https://willemcoops.github.io/familie-coops/Oorsprong%20-%20Familie%20Coops.html">Oorsprong</a><a href="https://willemcoops.github.io/familie-coops/Heraldiek%20-%20Familie%20Coops.html">Heraldiek</a><a href="https://willemcoops.github.io/familie-coops/Contact%20Us%20-%20Familie%20Coops.html">Contact</a></nav>
 <main id="artikel"><article class="wrap">
 <header class="hero"><div><h1>Enkele zeevaarders</h1><p class="subtitle">Marine, hydrografie en koopvaardij in de familie Coops</p><p class="intro">Van een koninklijke brief voor Japan tot zeekaarten in Batavia en tankvaart in oorlogstijd. De loopbanen van deze zeevarenden laten zien hoeveel verschillende functies het werk op zee omvatte.</p></div></header>
