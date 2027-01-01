@@ -1,0 +1,25 @@
+name: IndexNow - Familie Coops
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'sitemap.xml'
+      - '208b9bfc59d7bf785ef6930534fe8d3d.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Notify IndexNow after Pages publication
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+        run: python3 .github/scripts/indexnow.py
