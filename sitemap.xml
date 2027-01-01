@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://willemcoops.github.io/familie-coops/</loc>
@@ -26,9 +26,6 @@
   </url>
   <url>
     <loc>https://willemcoops.github.io/familie-coops/Enkele%20zeevaarders%20-%20Familie%20Coops.html</loc>
-  </url>
-  <url>
-    <loc>https://willemcoops.github.io/familie-coops/Familie%20Coops.html</loc>
   </url>
   <url>
     <loc>https://willemcoops.github.io/familie-coops/Genealogie%20-%20Familie%20Coops.html</loc>
@@ -75,5 +72,7 @@
   <url>
     <loc>https://willemcoops.github.io/familie-coops/Johannes%20Jean%20Coops%20-%20Familie%20Coops.html</loc>
   </url>
-  <url><loc>https://willemcoops.github.io/familie-coops/Jan%20Coops%20en%20Mechteld%20Hassels%20-%20Familie%20Coops.html</loc></url>
+  <url>
+    <loc>https://willemcoops.github.io/familie-coops/Jan%20Coops%20en%20Mechteld%20Hassels%20-%20Familie%20Coops.html</loc>
+  </url>
 </urlset>
